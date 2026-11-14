@@ -1,0 +1,111 @@
+
+/* Gör det enklare att bestämma storleken på alla delar */
+* {
+    box-sizing: border-box;
+}
+
+/* Bestämmer hela sidans utseende */
+body {
+    font-family: Arial, sans-serif; /* Typsnitt */
+    margin: 0; /* Tar bort yttre avstånd */
+    padding: 0; /* Tar bort inre avstånd */
+    background-color: #f4f6f9; /* Ljusgrå bakgrund */
+    color: #333333; /* Mörk text */
+    display: flex; /* Gör sidan flexibel */
+    flex-direction: column; /* Placerar delarna under varandra */
+    min-height: 100vh; /* Minst hela skärmens höjd */
+}
+
+/* Sidans huvudinnehåll */
+main {
+    flex: 1; /* Hjälper footern att hamna längst ner */
+    margin: 10px 20px; /* Avstånd runt innehållet */
+    padding: 30px; /* Utrymme inuti innehållet */
+}
+
+/* Sidans översta del */
+header {
+    background-color: #1e3a5f; /* Mörkblå bakgrund */
+    color: white; /* Vit text */
+    text-align: center; /* Centrerar texten */
+    padding: 40px 20px; /* Utrymme runt innehållet */
+}
+
+/* Huvudrubriken i headern */
+header h1 {
+    font-size: 36px; /* Rubrikens storlek */
+    margin-bottom: 15px; /* Avstånd under rubriken */
+}
+
+/* Placerar menyvalen på en rad */
+nav ul {
+    display: flex;
+    justify-content: center; /* Centrerar menyn */
+    gap: 20px; /* Avstånd mellan menyvalen */
+    list-style: none; /* Tar bort punkterna */
+    padding: 0;
+    margin: 0;
+}
+
+/* Utseendet på menyknapparna */
+nav a {
+    display: inline-block;
+    background-color: white; /* Vit bakgrund */
+    color: #1e3a5f; /* Mörkblå text */
+    text-decoration: none; /* Tar bort understrykning */
+    padding: 10px 20px;
+    border-radius: 8px; /* Rundade hörn */
+}
+
+/* Ändrar färg när muspekaren är över knappen */
+nav a:hover {
+    background-color: #1e3a5f;
+    color: white;
+    transition: 0.3s; /* Mjuk färgändring */
+}
+
+/* Sidans nedersta del */
+footer {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Rubriker i huvudinnehållet */
+main h2 {
+    color: #1e3a5f;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Mindre underrubriker */
+main h3 {
+    color: #1e3a5f;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* Vanliga textstycken */
+main p {
+    font-size: 18px;
+    line-height: 1.6; /* Avstånd mellan textrader */
+    color: #333333;
+}
+
+/* Det vita välkomstkortet på startsidan */
+.welcome-card {
+    background-color: white;
+    max-width: 800px; /* Kortets största bredd */
+    margin: 40px auto; /* Centrerar kortet */
+    padding: 40px;
+    border-radius: 12px; /* Rundade hörn */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Lätt skugga */
+}
+
+/* Rubriken i välkomstkortet */
+.welcome-card h2 {
+    color: #1e3a5f;
+    font-size: 32px;
+    margin-top: 0;
+}
