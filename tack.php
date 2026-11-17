@@ -39,26 +39,62 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
 <body>
 
-    <header class="thank-you__header">
+    <!-- Här börjar sidans översta del. -->
+    <header class="header">
 
-        <nav class="thank-you__nav" aria-label="Huvudmeny">
-            <ul class="thank-you__nav-list">
-                <li><a class="thank-you__nav-link" href="index.html">Startsida</a></li>
-                <li><a class="thank-you__nav-link" href="minsida.html">Om mig</a></li>
-                <li><a class="thank-you__nav-link" href="kompetens.html">Mina kompetenser</a></li>
-                <li><a class="thank-you__nav-link" href="utbildning.html">Mina utbildningar</a></li>
-                <li><a class="thank-you__nav-link" href="projekt.html">Mina projekt</a></li>
-                <li><a class="thank-you__nav-link" href="kontakt.html">Kontakta mig</a></li>
+        <!-- Här finns webbplatsens meny. -->
+        <nav class="header__nav" aria-label="Huvudmeny">
+
+            <!-- Här samlar vi alla menyval. -->
+            <ul class="header__nav-list">
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="index.html">
+                        Startsida
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="minsida.html">
+                        Om mig
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="kompetens.html">
+                        Mina kompetenser
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="utbildning.html">
+                        Mina utbildningar
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="projekt.html">
+                        Mina projekt
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="kontakt.html">
+                        Kontakta mig
+                    </a>
+                </li>
+
             </ul>
+
         </nav>
 
-        <h1 class="thank-you__title">Tack för ditt meddelande!</h1>
+        <h1 class="header__title">Tack för ditt meddelande!</h1>
 
     </header>
 
-    <main class="thank-you__main">
+    <main class="main">
 
-        <section class="thank-you__section" aria-labelledby="confirmation-title">
+        <section class="thank-you" aria-labelledby="confirmation-title">
 
             <h2 class="thank-you__heading" id="confirmation-title">
                 Meddelandet har tagits emot
@@ -102,8 +138,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
     </main>
 
-    <footer class="thank-you__footer">
-        <p class="thank-you__footer-text">
+    <footer class="footer">
+        <p class="footer__text">
             Digitalt portfolio – Skolprojekt 2026
         </p>
     </footer>
