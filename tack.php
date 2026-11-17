@@ -1,4 +1,3 @@
-
 <?php
 
 // Kontrollera att formuläret har skickats med POST
@@ -34,6 +33,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     <title>Tack för ditt meddelande – Alidin Herzada</title>
 
     <link rel="stylesheet" href="css/style.css">
+
     <script src="js/script.js" defer></script>
 </head>
 
@@ -41,52 +41,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
     <!-- Här börjar sidans översta del. -->
     <header class="header">
-
-        <!-- Här finns webbplatsens meny. -->
-        <nav class="header__nav" aria-label="Huvudmeny">
-
-            <!-- Här samlar vi alla menyval. -->
-            <ul class="header__nav-list">
-
-                <li class="header__nav-item">
-                    <a class="header__nav-link" href="index.html">
-                        Startsida
-                    </a>
-                </li>
-
-                <li class="header__nav-item">
-                    <a class="header__nav-link" href="minsida.html">
-                        Om mig
-                    </a>
-                </li>
-
-                <li class="header__nav-item">
-                    <a class="header__nav-link" href="kompetens.html">
-                        Mina kompetenser
-                    </a>
-                </li>
-
-                <li class="header__nav-item">
-                    <a class="header__nav-link" href="utbildning.html">
-                        Mina utbildningar
-                    </a>
-                </li>
-
-                <li class="header__nav-item">
-                    <a class="header__nav-link" href="projekt.html">
-                        Mina projekt
-                    </a>
-                </li>
-
-                <li class="header__nav-item">
-                    <a class="header__nav-link" href="kontakt.html">
-                        Kontakta mig
-                    </a>
-                </li>
-
-            </ul>
-
-        </nav>
 
         <h1 class="header__title">Tack för ditt meddelande!</h1>
 
@@ -130,8 +84,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
             </dl>
 
-            <a class="thank-you__link" href="kontakt.html">
-                Tillbaka till kontaktsidan
+            <a class="thank-you__link" href="index.html">
+                Tillbaka till startsidan
             </a>
 
         </section>

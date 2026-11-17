@@ -1,122 +1,228 @@
 
-/* Gör det enklare att bestämma storleken på alla delar */
+/* Grundinställningar */
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
-/* Bestämmer hela sidans utseende */
 body {
-    font-family: Arial, sans-serif; /* Typsnitt */
-    margin: 0; /* Tar bort yttre avstånd */
-    padding: 0; /* Tar bort inre avstånd */
-    background-color: #f4f6f9; /* Ljusgrå bakgrund */
-    color: #333333; /* Mörk text */
-    display: flex; /* Gör sidan flexibel */
-    flex-direction: column; /* Placerar delarna under varandra */
-    min-height: 100vh; /* Minst hela skärmens höjd */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f9;
+  color: #333333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
 /* Sidans huvudinnehåll */
-main {
-    flex: 1; /* Hjälper footern att hamna längst ner */
-    margin: 10px 20px; /* Avstånd runt innehållet */
-    padding: 30px; /* Utrymme inuti innehållet */
+.main {
+  flex: 1;
+  margin: 10px 20px;
+  padding: 30px;
 }
 
-/* Sidans översta del */
-header {
-    background-color: #1e3a5f; /* Mörkblå bakgrund */
-    color: white; /* Vit text */
-    text-align: center; /* Centrerar texten */
-    padding: 40px 20px; /* Utrymme runt innehållet */
+/* Header och footer */
+.header,
+.footer {
+  background-color: #1e3a5f;
+  color: rgb(255, 255, 255);
+  text-align: center;
 }
 
-/* Huvudrubriken i headern */
-header h1 {
-    font-size: 36px; /* Rubrikens storlek */
-    margin-bottom: 15px; /* Avstånd under rubriken */
+.header {
+  padding: 40px 20px;
 }
 
-/* Placerar menyvalen på en rad */
-nav ul {
-    display: flex;
-    justify-content: center; /* Centrerar menyn */
-    gap: 20px; /* Avstånd mellan menyvalen */
-    list-style: none; /* Tar bort punkterna */
-    padding: 0;
-    margin: 0;
+.footer {
+  padding: 10px;
 }
 
-/* Utseendet på menyknapparna */
-nav a {
-    display: inline-block;
-    background-color: white; /* Vit bakgrund */
-    color: #1e3a5f; /* Mörkblå text */
-    text-decoration: none; /* Tar bort understrykning */
-    padding: 10px 20px;
-    border-radius: 8px; /* Rundade hörn */
+/* Huvudrubriken */
+.header__title {
+  font-size: 36px;
+  margin-bottom: 15px;
 }
 
-/* Ändrar färg när muspekaren är över knappen */
-nav a:hover {
-    background-color: #1e3a5f;
-    color: white;
-    transition: 0.3s; /* Mjuk färgändring */
+/* Menyn */
+.header__nav-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
 
-/* Sidans nedersta del */
-footer {
-    background-color: #1e3a5f;
-    color: white;
-    text-align: center;
-    padding: 10px;
+/* Menyknappar */
+.header__nav-link {
+  display: inline-block;
+  background-color: white;
+  color: #010051;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
 }
 
-/* Rubriker i huvudinnehållet */
-main h2 {
-    color: #1e3a5f;
-    font-size: 28px;
-    margin-bottom: 20px;
+.header__nav-link:hover {
+  background-color: #1e3a5f;
+  color: white;
+  transition: 0.3s;
 }
 
-/* Mindre underrubriker */
-main h3 {
-    color: #1e3a5f;
-    font-size: 22px;
-    margin-bottom: 15px;
+/* Stora rubriker */
+.welcome__title,
+.about__title,
+.skills__title,
+.projects__title,
+.education__title,
+.contact__heading,
+.contact-information__heading,
+.thank-you__heading {
+  color: #1e3a5f;
+  font-size: 28px;
+  margin-bottom: 20px;
 }
 
-/* Vanliga textstycken */
-main p {
-    font-size: 18px;
-    line-height: 1.6; /* Avstånd mellan textrader */
-    color: #333333;
+/* Mindre rubriker */
+.skills__item-title,
+.projects__item-title,
+.education__item-title {
+  color: #1e3a5f;
+  font-size: 22px;
+  margin-bottom: 15px;
 }
 
-/* Det vita välkomstkortet på startsidan */
-.welcome-card {
-    background-color: white;
-    max-width: 800px; /* Kortets största bredd */
-    margin: 40px auto; /* Centrerar kortet */
-    padding: 40px;
-    border-radius: 12px; /* Rundade hörn */
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Lätt skugga */
+/* Vanlig text */
+.welcome__text,
+.about__text,
+.skills__item-text,
+.projects__item-text,
+.education__item-text,
+.contact-information__text,
+.thank-you__text,
+.contact__result {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #1e3a5f;
 }
 
-/* Rubriken i välkomstkortet */
-.welcome-card h2 {
-    color: #1e3a5f;
-    font-size: 32px;
-    margin-top: 0;
+/* Välkomstkort */
+.welcome {
+  background-color: white;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
+.welcome__title {
+  font-size: 32px;
+  margin-top: 0;
+}
+
+/* Bild */
 .image__picture {
   width: 200px;
   height: 200px;
-  border-radius: 50%; /* Gör bilden rund */
+  border-radius: 50%;
   object-fit: cover;
 }
 
 .image__caption {
   font-size: 14px;
+}
+
+/* Kontaktformulär */
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 600px;
+}
+
+.contact__label {
+  font-size: 18px;
+}
+
+/* Formulärfält */
+.contact__input,
+.contact__select,
+.contact__textarea {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #999;
+  border-radius: 5px;
+}
+
+.contact__textarea {
+  min-height: 100px;
+}
+
+.contact__fieldset {
+  border: 1px solid #999;
+  border-radius: 5px;
+}
+
+/* Skicka-knapp */
+.contact__button {
+  background-color: #1e3a5f;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact__button:hover,
+.thank-you__link:hover {
+  background-color: #365b85;
+}
+
+/* Tack-sidan */
+.thank-you {
+  background-color: white;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.thank-you__heading {
+  margin-top: 0;
+}
+
+.thank-you__text {
+  margin-bottom: 15px;
+}
+
+/* Sammanfattning av uppgifter */
+.thank-you__details {
+  background-color: #f4f6f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.thank-you__details dt {
+  font-weight: bold;
+  color: #1e3a5f;
+  margin-top: 10px;
+}
+
+.thank-you__details dd {
+  margin: 5px 0 10px 0;
+}
+
+/* Tillbaka-knapp */
+.thank-you__link {
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+  background-color: #1e3a5f;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
 }
