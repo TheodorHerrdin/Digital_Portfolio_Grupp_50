@@ -25,59 +25,141 @@
 </head>
 
 <body>
-<header>
-    
-    <nav>
-    <a href="index.html">Startsida</a>
-    <a href="minsida.html">Om mig</a>
-    <a href="kompetens.html">Mina kompetenser</a>
-    <a href="utbildning.html">Mina utbildningar</a>
-    <a href="projekt.html">Mina projekt</a>
-    <a href="kontakt.html">Kontakta mig</a>
-    </nav>
 
-    <h1>Min utbildning</h1>
-    <p>
-        Här kan du läsa om Alidins utbildning,
-        kunskaper och utveckling inom IT-säkerhet.
-    </p>
-</header>
-<main>
-    <section>
-        <h2>IT-säkerhet vid Högskolan Dalarna</h2>
-        <p>
-            Alidin studerar IT-säkerhet vid Högskolan Dalarna.
-            Utbildningen ger honom kunskaper inom
-            cybersäkerhet, programmering, nätverk
-            och informationssäkerhet.
+    <!-- Här börjar sidans översta del. -->
+    <header class="header">
+
+        <!-- Här finns webbplatsens meny. -->
+        <nav class="header__nav" aria-label="Huvudmeny">
+
+            <!-- Här samlar vi alla menyval. -->
+            <ul class="header__nav-list">
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="index.html">
+                        Startsida
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="minsida.html">
+                        Om mig
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="kompetens.html">
+                        Mina kompetenser
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="utbildning.html" aria-current="page">
+                        Mina utbildningar
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="projekt.html">
+                        Mina projekt
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="kontakt.html">
+                        Kontakta mig
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <!-- Sidans huvudrubrik. -->
+        <h1 class="header__title">
+            Mina utbildningar
+        </h1>
+
+        <!-- Beskriver vad sidan handlar om. -->
+        <p class="header__text">
+            Här kan du läsa om Alidins utbildning,
+            kunskaper och utveckling inom IT-säkerhet.
         </p>
-    </section>
-</main>
-<main>
-    <section>
-        <h2>Vad innehåller utbildningen?</h2>
-        <p>
-            Under utbildningen får Alidin lära sig om
-            olika områden inom IT, bland annat nätverk,
-            programmering, databaser och cybersäkerhet.
-            Han får också utveckla sin förmåga att
-            identifiera och förebygga digitala säkerhetshot.
+
+    </header>
+
+    <!-- Här börjar sidans viktigaste innehåll. -->
+    <main class="main">
+
+        <!-- Här samlar vi information om utbildningen. -->
+        <section class="education" aria-labelledby="education-title">
+
+            <h2 class="education__title" id="education-title">
+                Min utbildning
+            </h2>
+
+            <!-- Första delen om utbildningen. -->
+            <article class="education__item">
+
+                <h3 class="education__item-title">
+                    IT-säkerhet vid Högskolan Dalarna
+                </h3>
+
+                <p class="education__item-text">
+                    Alidin studerar IT-säkerhet vid Högskolan Dalarna.
+                    Utbildningen ger honom kunskaper inom
+                    cybersäkerhet, programmering, nätverk
+                    och informationssäkerhet.
+                </p>
+
+            </article>
+
+            <!-- Andra delen om utbildningens innehåll. -->
+            <article class="education__item">
+
+                <h3 class="education__item-title">
+                    Vad innehåller utbildningen?
+                </h3>
+
+                <p class="education__item-text">
+                    Under utbildningen får Alidin lära sig om
+                    olika områden inom IT, bland annat nätverk,
+                    programmering, databaser och cybersäkerhet.
+                    Han får också utveckla sin förmåga att
+                    identifiera och förebygga digitala säkerhetshot.
+                </p>
+
+            </article>
+
+            <!-- Tredje delen om framtida mål. -->
+            <article class="education__item">
+
+                <h3 class="education__item-title">
+                    Framtida utveckling
+                </h3>
+
+                <p class="education__item-text">
+                    Alidin vill fortsätta utveckla sina kunskaper
+                    inom IT-säkerhet och cybersäkerhet.
+                    Hans mål är att lära sig mer om nätverkssäkerhet,
+                    etisk hackning och hur man skyddar digitala system
+                    mot cyberattacker.
+                </p>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Här börjar sidans nedersta del. -->
+    <footer class="footer">
+
+        <p class="footer__text">
+            Digitalt portfolio – Skolprojekt 2026
         </p>
-    </section>
-    <section>
-        <h2>Framtida utveckliing</h2>
-        <p>
-            Alidin vill fortsätta utveckla sina kunskaper
-            inom IT-säkerhet och cybersäkerhet.
-            Hans mål är att lära sig mer om nätverkssäkerhet,
-            etisk hackning och hur man skyddar digitala system
-            mot cyberattacker.
-        </p>
-    </section>
-</main>
-<footer>
-    <p>Digitalt portfolio skolprojekt 2026</p>  
-</footer>
+
+    </footer>
 
 </body>
 </html>
