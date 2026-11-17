@@ -10,10 +10,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Beskriver vad kontaktsidan handlar om för sökmotorer. -->
-    <meta name="description" content="Kontakta Alidin Herzada via kontaktformulär, e-post eller LinkedIn.">
+    <meta name="description" content="Kontakta Alidin Herrzada via kontaktformulär, e-post eller LinkedIn.">
 
     <!-- Sidans namn som visas i webbläsaren. -->
-    <title>Kontakta mig – Alidin Herzada</title>
+    <title>Kontakta mig – Alidin Herrzada</title>
 
     <!-- Kopplar HTML-sidan till CSS-filen. -->
     <link rel="stylesheet" href="css/style.css">
@@ -25,38 +25,70 @@
 <body>
 
     <!-- Sidans övre del med meny och rubrik. -->
-    <header class="contact-header">
+    <header class="header">
 
-        <!-- Menyn hjälper besökaren att hitta mellan sidorna. -->
-        <nav class="contact-header__nav" aria-label="Huvudmeny">
+        <!-- Här finns webbplatsens meny. -->
+        <nav class="header__nav" aria-label="Huvudmeny">
 
-            <ul class="contact-header__nav-list">
-                <li><a class="contact-header__nav-link" href="index.html">Startsida</a></li>
-                <li><a class="contact-header__nav-link" href="minsida.html">Om mig</a></li>
-                <li><a class="contact-header__nav-link" href="kompetens.html">Mina kompetenser</a></li>
-                <li><a class="contact-header__nav-link" href="utbildning.html">Mina utbildningar</a></li>
-                <li><a class="contact-header__nav-link" href="projekt.html">Mina projekt</a></li>
-                <li><a class="contact-header__nav-link" href="kontakt.html" aria-current="page">Kontakta mig</a></li>
+            <!-- Här samlar vi alla menyval. -->
+            <ul class="header__nav-list">
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="index.html">
+                        Startsida
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="minsida.html">
+                        Om mig
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="kompetens.html">
+                        Mina kompetenser
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="utbildning.html">
+                        Mina utbildningar
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="projekt.html">
+                        Mina projekt
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="kontakt.html" aria-current="page">
+                        Kontakta mig
+                    </a>
+                </li>
+
             </ul>
 
         </nav>
 
         <!-- Sidans huvudrubrik. -->
-        <h1 class="contact-header__title">Kontakta mig</h1>
+        <h1 class="header__title">Kontakta mig</h1>
 
-        <p class="contact-header__text">
-            Här hittar du information om hur du kan komma i kontakt med Alidin Herzada.
+        <p class="header__text">
+            Här hittar du information om hur du kan komma i kontakt med Alidin Herrzada.
         </p>
 
     </header>
 
     <!-- Här börjar sidans huvudsakliga innehåll. -->
-    <main class="contact-main">
+    <main class="main">
 
         <!-- Sektion med kontaktformuläret. -->
-        <section class="contact" aria-labelledby="contact-title">
+        <section class="contact" aria-labelledby="contact__title">
 
-            <h2 class="contact__heading" id="contact-title">Skicka ett meddelande</h2>
+            <h2 class="contact__heading" id="contact__title">Skicka ett meddelande</h2>
 
             <!-- Formuläret skickar informationen till tack.php med POST. -->
             <form class="contact__form" action="tack.php" method="POST">
@@ -124,14 +156,14 @@
         </section>
 
         <!-- Egen sektion med kontaktuppgifter. -->
-        <section class="contact-information" aria-labelledby="contact-information-title">
+        <section class="contact-information" aria-labelledby="contact-information__title">
 
-            <h2 class="contact-information__heading" id="contact-information-title">
+            <h2 class="contact-information__heading" id="contact-information__title">
                 Kontaktuppgifter
             </h2>
 
             <p class="contact-information__text">
-                Vill du komma i kontakt med Alidin Herzada?
+                Vill du komma i kontakt med Alidin Herrzada?
                 Här hittar du hans kontaktuppgifter.
             </p>
 
@@ -172,9 +204,9 @@
     </main>
 
     <!-- Sidans nedersta del. -->
-    <footer class="contact-footer">
+    <footer class="footer">
 
-        <p class="contact-footer__text">
+        <p class="footer__text">
             Digitalt portfolio – Skolprojekt 2026
         </p>
 
