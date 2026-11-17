@@ -110,13 +110,13 @@ main p {
     margin-top: 0;
 }
 
-.profile-image {
+.image__picture {
   width: 200px;
   height: 200px;
   border-radius: 50%; /* Gör bilden rund */
   object-fit: cover;
 }
 
-.profile-caption {
+.image__caption {
   font-size: 14px;
 }
