@@ -1,47 +1,131 @@
+
 <!DOCTYPE html>
 <html lang="sv">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Digitalt portfolio av Theodor Herrdin, Bakir Alizada</title>
-  <meta name="description" content="Ett digitalt portfolio för Theodor Herrdin och Bakir Alizada.">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
-</head>
-<body>
-  <header>
-    <h1>Digitalt portfolio för Alidin Herrzada</h1>
-    <p>Välkommen till mitt digitala portfolio! Här kan du lära dig mer om mig, mina kompetenser, utbildningar och projekt. Du kan också kontakta mig direkt via kontaktformuläret.</p>
-    <nav aria-label="Huvudmeny">
-      <ul>
-        <li><a href="index.html">Startsida</a></li>
-        <li><a href="minsida.html">Om mig</a></li>
-        <li><a href="kompetens.html">Mina kompetenser</a></li>
-        <li><a href="utbildning.html">Mina utbildningar</a></li>
-        <li><a href="projekt.html">Mina projekt</a></li>
-        <li><a href="kontakt.html">Kontakta mig</a></li>
-      </ul>
-    </nav>
-  </header>
-  
-  <main>
-    <section class="welcome-card">
-        <h2>Välkommen!</h2>
 
-        <p>
-            Hej och välkommen till mitt digitala portfolio.
-            Här kan du lära känna mig och ta del av min
-            utbildning, mina kunskaper och mina projekt inom IT.
+<head>
+
+    <!-- Berättar att sidan använder svenska. -->
+    <meta charset="UTF-8">
+
+    <!-- Gör att sidan fungerar bra på mobil och dator. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Beskriver sidan för sökmotorer. -->
+    <meta name="description" content="Ett digitalt portfolio med information om utbildning, kompetenser och projekt inom IT.">
+
+    <!-- Namnet som visas i webbläsarens flik. -->
+    <title>Startsida – Digitalt portfolio</title>
+
+    <!-- Kopplar ihop HTML med CSS. -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Kopplar ihop HTML med JavaScript. -->
+    <script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- Här börjar sidans översta del. -->
+    <header class="header">
+
+        <!-- Här finns webbplatsens meny. -->
+        <nav class="header__nav" aria-label="Huvudmeny">
+
+            <!-- Här samlar vi alla menyval i en lista. -->
+            <ul class="header__nav-list">
+
+                <li class="header__nav-item">
+                    <!-- aria-current berättar att vi är på startsidan. -->
+                    <a class="header__nav-link" href="index.html" aria-current="page">
+                        Startsida
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="minsida.html">
+                        Om mig
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="kompetens.html">
+                        Mina kompetenser
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="utbildning.html">
+                        Mina utbildningar
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="projekt.html">
+                        Mina projekt
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="kontakt.html">
+                        Kontakta mig
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <!-- Sidans största rubrik. -->
+        <h1 class="header__title">
+            Mitt digitala portfolio
+        </h1>
+
+        <!-- En kort välkomsttext. -->
+        <p class="header__text">
+            Välkommen till mitt digitala portfolio!
+            Här kan du lära dig mer om mig, mina kompetenser,
+            utbildningar och projekt.
         </p>
 
-        <a href="minsida.html" class="welcome-button">
-            Läs mer om mig
-        </a>
-    </section>
-</main>
+    </header>
 
-  <footer>
-    <p>Digitalt portfolio skolprojekt 2026</p>
-  </footer>
+    <!-- Här börjar sidans viktigaste innehåll. -->
+    <main class="main">
+
+        <!-- Den här delen välkomnar besökaren. -->
+        <section class="welcome" aria-labelledby="welcome-title">
+
+            <!-- Rubrik för välkomsttexten. -->
+            <h2 class="welcome__title" id="welcome-title">
+                Välkommen!
+            </h2>
+
+            <!-- Text som berättar vad besökaren kan hitta på sidan. -->
+            <p class="welcome__text">
+                Hej och välkommen till mitt digitala portfolio.
+                Här kan du lära känna mig och ta del av min
+                utbildning, mina kunskaper och mina projekt inom IT.
+            </p>
+
+            <!-- Den här länken tar besökaren till sidan Om mig. -->
+            <a class="welcome__button" href="minsida.html">
+                Läs mer om mig
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Här börjar sidans nedersta del. -->
+    <footer class="footer">
+
+        <!-- Information som visas längst ner på sidan. -->
+        <p class="footer__text">
+            Digitalt portfolio – Skolprojekt 2026
+        </p>
+
+    </footer>
+
 </body>
 </html>

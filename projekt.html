@@ -1,85 +1,199 @@
+
 <!DOCTYPE html>
 <html lang="sv">
+
 <head>
+
+    <!-- Berättar att sidan använder svenska bokstäver. -->
     <meta charset="UTF-8">
+
+    <!-- Anpassar sidan till mobil och dator. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mina projekt</title>
+
+    <!-- Beskriver sidan för sökmotorer. -->
+    <meta name="description" content="Läs om Alidins projekt inom programmering, C#, IT-säkerhet och webbutveckling.">
+
+    <!-- Namnet som visas i webbläsarens flik. -->
+    <title>Mina projekt – Digitalt portfolio</title>
+
+    <!-- Kopplar HTML till CSS. -->
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- Kopplar HTML till JavaScript. -->
+    <script src="js/script.js" defer></script>
+
 </head>
+
 <body>
-<header>
-    
-    <nav>
-    <a href="index.html">Startsida</a>
-    <a href="minsida.html">Om mig</a>
-    <a href="kompetens.html">Mina kompetenser</a>
-    <a href="utbildning.html">Mina utbildningar</a>
-    <a href="projekt.html">Mina projekt</a>
-    <a href="kontakt.html">Kontakta mig</a>
-    </nav>
 
-    <h1>Mina projekt</h1>
-    <p>
-        Här kan du läsa om Alidins projekt och
-        erfarenheter som han har utvecklat under sina tre
-        första terminer på utbildningen IT-säkerhet och
-        mjukvarutestning vid Högskolan Dalarna.
-    </p>
-</header>
-<main>
-    <section>
-        <h2>Projekt inom programmering</h2>
-        <p>
-            Alidin har arbetat med olika programmeringsuppgifter
-            under sin utbildning. Projekten har gett honom
-            praktisk erfarenhet av att skriva kod, lösa problem
-            och förstå hur program fungerar.
-        </p>
-    </section>
-    <section>
-        <h2>Grupprojekt – Paketleverans och spårning</h2>
-        <p>
-            Alidin har deltagit i ett grupprojekt där gruppen
-            utvecklade ett system för att registrera och spåra
-            paketleveranser. Projektet använde objektorienterad
-            programmering och designmönster för att hantera
-            paketens olika leveransstatusar och skicka
-            uppdateringar till kunder.
-        </p>
-    </section>
-    <section>
-        <h2>Programmering i C#</h2>
-        <p>
-            Alidin har genomfört programmeringsuppgifter i C#
-            där han bland annat har arbetat med variabler,
-            användarinmatning, beräkningar, villkor och loopar.
-            Ett exempel är ett program som beräknar vindkyla.
-        </p>
-    </section>
-    <section>
-        <h2>IT-säkerhet i skolmiljöer</h2>
-        <p>
-            Alidin deltog i ett grupparbete om digitala hot
-            mot skolor. Gruppen undersökte bland annat
-            nätfiske, dataintrång och överbelastningsattacker
-            samt tog fram förslag på hur skolor can förbättra
-            sitt IT-säkerhetsarbete.
-        </p>
-    </section>
-    <section>
-        <h2>Digital portfolio</h2>
-        <p>
-            Alidin arbetar med att skapa en personlig webbplats
-            med HTML. Webbplatsen innehåller flera sidor som
-            presenterar hans utbildning, kompetenser och projekt.
-        </p>
-</section>
-</body>
-</html>
-</main>
+    <!-- Här börjar sidans översta del. -->
+    <header class="header">
 
-<footer>
-    <p>Digitalt portfolio – Skolprojekt 2026</p>
-</footer>
+        <!-- Här finns webbplatsens meny. -->
+        <nav class="header__nav" aria-label="Huvudmeny">
+
+            <!-- Här samlar vi alla menyval. -->
+            <ul class="header__nav-list">
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="index.html">
+                        Startsida
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="minsida.html">
+                        Om mig
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="kompetens.html">
+                        Mina kompetenser
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="utbildning.html">
+                        Mina utbildningar
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="projekt.html" aria-current="page">
+                        Mina projekt
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="kontakt.html">
+                        Kontakta mig
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <!-- Sidans huvudrubrik. -->
+        <h1 class="header__title">
+            Mina projekt
+        </h1>
+
+        <!-- Beskriver vad sidan handlar om. -->
+        <p class="header__text">
+            Här kan du läsa om Alidins projekt och
+            erfarenheter som han har utvecklat under sina tre
+            första terminer på utbildningen IT-säkerhet och
+            mjukvarutestning vid Högskolan Dalarna.
+        </p>
+
+    </header>
+
+    <!-- Här börjar sidans viktigaste innehåll. -->
+    <main class="main">
+
+        <!-- Här samlar vi alla projekt. -->
+        <section class="projects" aria-labelledby="projects-title">
+
+            <h2 class="projects__title" id="projects-title">
+                Mina erfarenheter och projekt
+            </h2>
+
+            <!-- Projekt 1. -->
+            <article class="projects__item">
+
+                <h3 class="projects__item-title">
+                    Projekt inom programmering
+                </h3>
+
+                <p class="projects__item-text">
+                    Alidin har arbetat med olika programmeringsuppgifter
+                    under sin utbildning. Projekten har gett honom
+                    praktisk erfarenhet av att skriva kod, lösa problem
+                    och förstå hur program fungerar.
+                </p>
+
+            </article>
+
+            <!-- Projekt 2. -->
+            <article class="projects__item">
+
+                <h3 class="projects__item-title">
+                    Grupprojekt – Paketleverans och spårning
+                </h3>
+
+                <p class="projects__item-text">
+                    Alidin har deltagit i ett grupprojekt där gruppen
+                    utvecklade ett system för att registrera och spåra
+                    paketleveranser. Projektet använde objektorienterad
+                    programmering och designmönster för att hantera
+                    paketens olika leveransstatusar och skicka
+                    uppdateringar till kunder.
+                </p>
+
+            </article>
+
+            <!-- Projekt 3. -->
+            <article class="projects__item">
+
+                <h3 class="projects__item-title">
+                    Programmering i C#
+                </h3>
+
+                <p class="projects__item-text">
+                    Alidin har genomfört programmeringsuppgifter i C#
+                    där han bland annat har arbetat med variabler,
+                    användarinmatning, beräkningar, villkor och loopar.
+                    Ett exempel är ett program som beräknar vindkyla.
+                </p>
+
+            </article>
+
+            <!-- Projekt 4. -->
+            <article class="projects__item">
+
+                <h3 class="projects__item-title">
+                    IT-säkerhet i skolmiljöer
+                </h3>
+
+                <p class="projects__item-text">
+                    Alidin deltog i ett grupparbete om digitala hot
+                    mot skolor. Gruppen undersökte bland annat
+                    nätfiske, dataintrång och överbelastningsattacker
+                    samt tog fram förslag på hur skolor kan förbättra
+                    sitt IT-säkerhetsarbete.
+                </p>
+
+            </article>
+
+            <!-- Projekt 5. -->
+            <article class="projects__item">
+
+                <h3 class="projects__item-title">
+                    Digital portfolio
+                </h3>
+
+                <p class="projects__item-text">
+                    Alidin arbetar med att skapa en webbplats
+                    med HTML. Webbplatsen innehåller flera sidor som
+                    presenterar hans utbildning, kompetenser och projekt.
+                </p>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Här börjar sidans nedersta del. -->
+    <footer class="footer">
+
+        <p class="footer__text">
+            Digitalt portfolio – Skolprojekt 2026
+        </p>
+
+    </footer>
+
 </body>
 </html>

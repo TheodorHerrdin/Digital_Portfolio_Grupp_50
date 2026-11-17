@@ -1,83 +1,198 @@
 
 <!DOCTYPE html>
 <html lang="sv">
+
 <head>
+
+    <!-- Gör att svenska bokstäver visas rätt. -->
     <meta charset="UTF-8">
+
+    <!-- Anpassar sidan till mobil och dator. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mina kompetenser</title>
+
+    <!-- Beskriver sidan för sökmotorer. -->
+    <meta name="description" content="Läs om Alidins kompetenser inom programmering, webbutveckling, nätverk och IT.">
+
+    <!-- Namnet som visas i webbläsarens flik. -->
+    <title>Mina kompetenser – Digitalt portfolio</title>
+
+    <!-- Kopplar sidan till CSS-filen. -->
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- Kopplar sidan till JavaScript-filen. -->
+    <script src="js/script.js" defer></script>
+
 </head>
+
 <body>
-<header>
-    
-    <nav>
-    <a href="index.html">Startsida</a>
-    <a href="minsida.html">Om mig</a>
-    <a href="kompetens.html">Mina kompetenser</a>
-    <a href="utbildning.html">Mina utbildningar</a>
-    <a href="projekt.html">Mina projekt</a>
-    <a href="kontakt.html">Kontakta mig</a>
-    </nav>
 
-    <h1>Mina kompetenser</h1>
-    <p>
-    Här kan du läsa om Alidins tekniska kunskaper och
-    kompetenser som han har utvecklat under sina tre
-    första terminer på utbildningen IT-säkerhet och
-    mjukvarutestning vid Högskolan Dalarna.
-    </p>
-</header>
-<main>
-    <section>
-        <h2>Programmering</h2>
-        <p>
-            Alidin har grundläggande kunskaper inom
-            objektorienterad programmering och
-            skriptprogrammering. Han har fått erfarenhet
-            av att skriva kod och förstå hur program fungerar.
-        </p>
-    </section>
-    <section>
-        <h2>Webbutveckling</h2>
-        <p>
-            Alidin har grundläggande kunskaper i HTML och CSS.
-            Han har arbetat med att skapa webbsidor och lära sig
-            hur webbplatser kan anpassas till olika skärmstorlekar.
-         </p>
-    </section>
-    <section>
-        <h2>Operativsystem och nätverk</h2>
-        <p>
-            Alidin har fått grundläggande kunskaper om operativsystem
-            och datakommunikation. Han har lärt sig hur datorer
-            fungerar och hur olika enheter kommunicerar med varandra
-            genom nätverk.
-        </p>
-    </section>
-    <section>
-        <h2>Data och artificiell intelligens</h2>
-        <p>
-            Alidin har fått grundläggande kunskaper inom
-            data- och informationshantering samt artificiell
-            intelligens. Han har fått en introduktion till
-            hur data hanteras och hur AI kan användas inom IT.
+    <!-- Här börjar sidans översta del. -->
+    <header class="header">
 
+        <!-- Här finns webbplatsens meny. -->
+        <nav class="header__nav" aria-label="Huvudmeny">
+
+            <!-- Här samlas alla menyval. -->
+            <ul class="header__nav-list">
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="index.html">
+                        Startsida
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="minsida.html">
+                        Om mig
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="kompetens.html" aria-current="page">
+                        Mina kompetenser
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="utbildning.html">
+                        Mina utbildningar
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="projekt.html">
+                        Mina projekt
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="kontakt.html">
+                        Kontakta mig
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <!-- Sidans största rubrik. -->
+        <h1 class="header__title">
+            Mina kompetenser
+        </h1>
+
+        <!-- Beskriver vad sidan handlar om. -->
+        <p class="header__text">
+            Här kan du läsa om Alidins tekniska kunskaper och
+            kompetenser som han har utvecklat under sina tre
+            första terminer på utbildningen IT-säkerhet och
+            mjukvarutestning vid Högskolan Dalarna.
         </p>
-    </section>
-    <section>
-        <h2>Analys och logik</h2>
-        <p>
-        Alidin har fått grundläggande kunskaper inom
-        statistik, logik och matematik. Han har arbetat
-        med att analysera information och förstå
-        matematiska problem.
+
+    </header>
+
+    <!-- Här börjar sidans viktigaste innehåll. -->
+    <main class="main">
+
+        <!-- Här samlar vi alla kompetensområden. -->
+        <section class="skills" aria-labelledby="skills-title">
+
+            <!-- Rubrik för hela kompetensdelen. -->
+            <h2 class="skills__title" id="skills-title">
+                Mina kunskaper
+            </h2>
+
+            <!-- Första kompetensområdet. -->
+            <article class="skills__item">
+
+                <h3 class="skills__item-title">
+                    Programmering
+                </h3>
+
+                <p class="skills__item-text">
+                    Alidin har grundläggande kunskaper inom
+                    objektorienterad programmering och
+                    skriptprogrammering. Han har fått erfarenhet
+                    av att skriva kod och förstå hur program fungerar.
+                </p>
+
+            </article>
+
+            <!-- Andra kompetensområdet. -->
+            <article class="skills__item">
+
+                <h3 class="skills__item-title">
+                    Webbutveckling
+                </h3>
+
+                <p class="skills__item-text">
+                    Alidin har grundläggande kunskaper i HTML och CSS.
+                    Han har arbetat med att skapa webbsidor och lära sig
+                    hur webbplatser kan anpassas till olika skärmstorlekar.
+                </p>
+
+            </article>
+
+            <!-- Tredje kompetensområdet. -->
+            <article class="skills__item">
+
+                <h3 class="skills__item-title">
+                    Operativsystem och nätverk
+                </h3>
+
+                <p class="skills__item-text">
+                    Alidin har fått grundläggande kunskaper om operativsystem
+                    och datakommunikation. Han har lärt sig hur datorer
+                    fungerar och hur olika enheter kommunicerar med varandra
+                    genom nätverk.
+                </p>
+
+            </article>
+
+            <!-- Fjärde kompetensområdet. -->
+            <article class="skills__item">
+
+                <h3 class="skills__item-title">
+                    Data och artificiell intelligens
+                </h3>
+
+                <p class="skills__item-text">
+                    Alidin har fått grundläggande kunskaper inom
+                    data- och informationshantering samt artificiell
+                    intelligens. Han har fått en introduktion till
+                    hur data hanteras och hur AI kan användas inom IT.
+                </p>
+
+            </article>
+
+            <!-- Femte kompetensområdet. -->
+            <article class="skills__item">
+
+                <h3 class="skills__item-title">
+                    Analys och logik
+                </h3>
+
+                <p class="skills__item-text">
+                    Alidin har fått grundläggande kunskaper inom
+                    statistik, logik och matematik. Han har arbetat
+                    med att analysera information och förstå
+                    matematiska problem.
+                </p>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Här börjar sidans nedersta del. -->
+    <footer class="footer">
+
+        <!-- Texten som visas längst ner. -->
+        <p class="footer__text">
+            Digitalt portfolio – Skolprojekt 2026
         </p>
-    </section>
-</body>
-</html>
-</main>
-<footer>
-    <p>Digitalt portfolio – Skolprojekt 2026</p>
-</footer>
+
+    </footer>
+
 </body>
 </html>

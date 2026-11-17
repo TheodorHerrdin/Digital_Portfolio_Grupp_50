@@ -1,55 +1,182 @@
+
 <!DOCTYPE html>
 <html lang="sv">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Om mig</title>
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-<header>
-    
-    <nav>
-    <a href="index.html">Startsida</a>
-    <a href="minsida.html">Om mig</a>
-    <a href="kompetens.html">Mina kompetenser</a>
-    <a href="utbildning.html">Mina utbildningar</a>
-    <a href="projekt.html">Mina projekt</a>
-    <a href="kontakt.html">Kontakta mig</a>
-    </nav>
 
-    <h1>Om mig</h1>
-    <p>Lär känna Alidin Herzada, en student med intresse för IT och Cybersäkerhet.</p>
-</header>
-<main>
-    <section>
-        <h2>Vem är Alidin Herzada?</h2>
-        <p>
-            Alidin Herzada är en nyfiken och målmedveten person
-            med ett stort intresse för teknik, datorer
-            och digital säkerhet.
+<head>
+
+    <!-- Berättar att sidan använder svenska bokstäver. -->
+    <meta charset="UTF-8">
+
+    <!-- Anpassar sidan till mobil och dator. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Beskriver sidan för sökmotorer. -->
+    <meta name="description" content="Lär känna Alidin Herzada, hans intressen, personliga egenskaper och mål inom IT-säkerhet.">
+
+    <!-- Namnet som visas i webbläsarens flik. -->
+    <title>Om mig – Digitalt portfolio</title>
+
+    <!-- Kopplar HTML till CSS. -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Kopplar HTML till JavaScript. -->
+    <script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- Här börjar sidans översta del. -->
+    <header class="header">
+
+        <!-- Här finns webbplatsens meny. -->
+        <nav class="header__nav" aria-label="Huvudmeny">
+
+            <!-- Här samlar vi alla menyval. -->
+            <ul class="header__nav-list">
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="index.html">
+                        Startsida
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="minsida.html" aria-current="page">
+                        Om mig
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="kompetens.html">
+                        Mina kompetenser
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="utbildning.html">
+                        Mina utbildningar
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="projekt.html">
+                        Mina projekt
+                    </a>
+                </li>
+
+                <li class="header__nav-item">
+                    <a class="header__nav-link" href="kontakt.html">
+                        Kontakta mig
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <!-- Sidans huvudrubrik. -->
+        <h1 class="header__title">
+            Om mig
+        </h1>
+
+        <!-- Kort beskrivning av personen. -->
+        <p class="header__text">
+            Lär känna Alidin Herzada, en student med intresse
+            för IT och cybersäkerhet.
         </p>
-    </section>
-    <section>
-        <h2>Mina intressen</h2>
-        <p>
-            På fritiden tycker Alidin om att utforska ny teknik,
-            lära sig mer om datorer och utveckla sina kunskaper
-            inom programmering.
+
+    </header>
+
+    <!-- Här börjar sidans viktigaste innehåll. -->
+    <main class="main">
+
+        <!-- Här samlar vi information om Alidin. -->
+        <section class="about" aria-labelledby="about-title">
+
+            <h2 class="about__title" id="about-title">
+                Vem är Alidin Herzada?
+            </h2>
+
+            <p class="about__text">
+                Alidin Herzada är en nyfiken och målmedveten person
+                med ett stort intresse för teknik, datorer
+                och digital säkerhet.
+            </p>
+
+        </section>
+
+        <!-- Här visas en bild med en beskrivande bildtext. -->
+        <figure class="about__figure">
+
+            <img
+                class="about__image"
+                src="images/alidin.jpg"
+                alt="Porträtt av Alidin Herzada">
+
+            <figcaption class="about__caption">
+                Alidin Herzada – student med intresse för IT och cybersäkerhet.
+            </figcaption>
+
+        </figure>
+
+        <!-- Här beskriver vi Alidins intressen. -->
+        <section class="about" aria-labelledby="interests-title">
+
+            <h2 class="about__title" id="interests-title">
+                Mina intressen
+            </h2>
+
+            <p class="about__text">
+                På fritiden tycker Alidin om att utforska ny teknik,
+                lära sig mer om datorer och utveckla sina kunskaper
+                inom programmering.
+            </p>
+
+        </section>
+
+        <!-- Här beskriver vi personliga egenskaper. -->
+        <section class="about" aria-labelledby="qualities-title">
+
+            <h2 class="about__title" id="qualities-title">
+                Mina personliga egenskaper
+            </h2>
+
+            <p class="about__text">
+                Alidin är en ansvarstagande, nyfiken och engagerad person.
+                Han tycker om att lösa problem, samarbeta med andra
+                och lära sig nya saker. Han är också noggrann och
+                motiverad att utvecklas inom IT-området.
+            </p>
+
+        </section>
+
+        <!-- Här beskriver vi framtida yrkesmål. -->
+        <section class="about" aria-labelledby="goals-title">
+
+            <h2 class="about__title" id="goals-title">
+                Mina framtida mål
+            </h2>
+
+            <p class="about__text">
+                Alidin vill fortsätta utveckla sina kunskaper inom
+                IT och cybersäkerhet. Hans mål är att arbeta inom
+                IT-säkerhet och bidra till att skydda datorer,
+                nätverk och digital information.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Här börjar sidans nedersta del. -->
+    <footer class="footer">
+
+        <p class="footer__text">
+            Digitalt portfolio – Skolprojekt 2026
         </p>
-    </section>
-    <section>
-        <h2>Mina personliga egenskaper</h2>
-        <p>
-            Alidin är en ansvarstagande, nyfiken och engagerad person.
-            Han tycker om att lösa problem, samarbeta med andra
-            och lära sig nya saker. Han är också noggrann och
-            motiverad att utvecklas inom IT-området.
-        </p>
-    </section>
-</main>
-<footer>
-    <p>Digitalt portfolio skolprojekt 2026</p>
-</footer>
+
+    </footer>
+
 </body>
 </html>
