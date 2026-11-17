@@ -109,3 +109,14 @@ main p {
     font-size: 32px;
     margin-top: 0;
 }
+
+.profile-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%; /* Gör bilden rund */
+  object-fit: cover;
+}
+
+.profile-caption {
+  font-size: 14px;
+}

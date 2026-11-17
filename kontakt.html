@@ -23,153 +23,33 @@
 </head>
 
 <body>
+<header>
+        <nav>
+    <a href="index.html">Startsida</a>
+    <a href="minsida.html">Om mig</a>
+    <a href="kompetens.html">Mina kompetenser</a>
+    <a href="utbildning.html">Mina utbildningar</a>
+    <a href="projekt.html">Mina projekt</a>
+    <a href="kontakt.html">Kontakta mig</a>
+    </nav>
 
-    <!-- Sidans övre del med meny och rubrik. -->
-    <header class="contact-header">
-
-        <!-- Menyn hjälper besökaren att hitta mellan sidorna. -->
-        <nav class="contact-header__nav" aria-label="Huvudmeny">
-
-            <ul class="contact-header__nav-list">
-                <li><a class="contact-header__nav-link" href="index.html">Startsida</a></li>
-                <li><a class="contact-header__nav-link" href="minsida.html">Om mig</a></li>
-                <li><a class="contact-header__nav-link" href="kompetens.html">Mina kompetenser</a></li>
-                <li><a class="contact-header__nav-link" href="utbildning.html">Mina utbildningar</a></li>
-                <li><a class="contact-header__nav-link" href="projekt.html">Mina projekt</a></li>
-                <li><a class="contact-header__nav-link" href="kontakt.html" aria-current="page">Kontakta mig</a></li>
-            </ul>
-
-        </nav>
-
-        <!-- Sidans huvudrubrik. -->
-        <h1 class="contact-header__title">Kontakta mig</h1>
-
-        <p class="contact-header__text">
-            Här hittar du information om hur du kan komma i kontakt med Alidin Herzada.
+    <h1>Kontakta mig</h1>
+    <p>Här hittar du information om hur du kan komma i kontakt med Alidin Herzada.</p>
+</header>
+<main>
+    <section>
+        <h2>Kontaktuppgifter</h2>
+        <p>
+            Vill du komma i kontakt med Alidin Herzada?
+            Här hittar du hans kontaktuppgifter.
         </p>
-
-    </header>
-
-    <!-- Här börjar sidans huvudsakliga innehåll. -->
-    <main class="contact-main">
-
-        <!-- Sektion med kontaktformuläret. -->
-        <section class="contact" aria-labelledby="contact-title">
-
-            <h2 class="contact__heading" id="contact-title">Skicka ett meddelande</h2>
-
-            <!-- Formuläret skickar informationen till tack.php med POST. -->
-            <form class="contact__form" action="tack.php" method="POST">
-
-                <!-- Fält där besökaren skriver sitt namn. -->
-                <label class="contact__label" for="name">Namn:</label>
-                <input class="contact__input" type="text" id="name" name="name" required>
-
-                <!-- Fält där besökaren skriver sin e-postadress. -->
-                <label class="contact__label" for="email">E-post:</label>
-                <input class="contact__input" type="email" id="email" name="email" required>
-
-                <!-- Fält där besökaren kan skriva sitt telefonnummer. -->
-                <label class="contact__label" for="phone">Telefonnummer:</label>
-                <input class="contact__input" type="tel" id="phone" name="phone">
-
-                <!-- Rullgardinsmeny där besökaren väljer ämne. -->
-                <label class="contact__label" for="subject">Ämne:</label>
-
-                <select class="contact__select" id="subject" name="subject" required>
-                    <option value="">Välj ett ämne</option>
-                    <option value="arbete">Arbete</option>
-                    <option value="samarbete">Samarbete</option>
-                    <option value="ovrigt">Övrigt</option>
-                </select>
-
-                <!-- Grupperar alternativen för hur besökaren vill bli kontaktad. -->
-                <fieldset class="contact__fieldset">
-
-                    <legend class="contact__legend">Hur vill du bli kontaktad?</legend>
-
-                    <input class="contact__radio" type="radio" id="email-contact" name="contact-method" value="email" required>
-                    <label class="contact__radio-label" for="email-contact">E-post</label>
-
-                    <input class="contact__radio" type="radio" id="phone-contact" name="contact-method" value="phone">
-                    <label class="contact__radio-label" for="phone-contact">Telefon</label>
-
-                </fieldset>
-
-                <!-- Fält där besökaren skriver sitt meddelande. -->
-                <label class="contact__label" for="message">Meddelande:</label>
-                <textarea class="contact__textarea" id="message" name="message" required></textarea>
-
-                <!-- Knappen skickar formuläret. -->
-                <!-- JS-kroken förbereder en framtida JavaScript-funktion. -->
-                <button
-                    class="contact__button"
-                    type="submit"
-                    data-js-action="submit-contact"
-                    data-form-type="contact">
-
-                    Skicka
-
-                </button>
-
-            </form>
-
-            <!-- Här kan ett JavaScript-meddelande visas. -->
-            <p
-                class="contact__result"
-                data-js-target="contact-result"
-                aria-live="polite">
-            </p>
-
-        </section>
-
-        <!-- Egen sektion med kontaktuppgifter. -->
-        <section class="contact-information" aria-labelledby="contact-information-title">
-
-            <h2 class="contact-information__heading" id="contact-information-title">
-                Kontaktuppgifter
-            </h2>
-
-            <p class="contact-information__text">
-                Vill du komma i kontakt med Alidin Herzada?
-                Här hittar du hans kontaktuppgifter.
-            </p>
-
-            <!-- Lista med e-post, telefon och LinkedIn. -->
-            <ul class="contact-information__list">
-
-                <li class="contact-information__item">
-                    E-post:
-                    <a class="contact-information__link" href="mailto:h25alidin@du.se">
-                        h25alidin@du.se
-                    </a>
-                </li>
-
-                <li class="contact-information__item">
-                    Telefon:
-                    <a class="contact-information__link" href="tel:0701234567">
-                        070-1234567
-                    </a>
-                </li>
-
-                <li class="contact-information__item">
-                    LinkedIn:
-                    <a
-                        class="contact-information__link"
-                        href="https://www.linkedin.com/in/ditt-anvandarnamn/"
-                        target="_blank"
-                        rel="noopener noreferrer">
-
-                        Besök min LinkedIn-profil
-
-                    </a>
-                </li>
-
-            </ul>
-
-        </section>
-
-    </main>
+    <ul>
+        <li>E-post: h25alidin@du.se</li>
+        <li>Telefon: 070-1234567</li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/alidin">Alidins LinkedIn-profil</a></li>
+    </ul>
+    </section>
+</main>
 
     <!-- Sidans nedersta del. -->
     <footer class="contact-footer">
