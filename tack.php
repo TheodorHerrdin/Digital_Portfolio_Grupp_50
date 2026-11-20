@@ -3,7 +3,7 @@
 // Kontrollera att formuläret har skickats med POST
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
-    // Hämta information från kontaktformuläret
+    // Hämtar information från kontaktformuläret
     $name = htmlspecialchars($_POST["name"] ?? "", ENT_QUOTES, "UTF-8");
     $email = htmlspecialchars($_POST["email"] ?? "", ENT_QUOTES, "UTF-8");
     $phone = htmlspecialchars($_POST["phone"] ?? "", ENT_QUOTES, "UTF-8");
@@ -13,7 +13,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
 } else {
 
-    // Om någon öppnar sidan direkt
+    // berättar att man måste fylla i kontaktformuläret först innan man går till tack-sidan.
     echo "Du måste skicka formuläret först.";
     exit;
 
@@ -21,25 +21,42 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
 ?>
 
+<!DOCTYPE html>       
+<html lang="sv">                            
+
+<head>
+<!-- Gör att webbläsaren använder HTML5. -->
 <!DOCTYPE html>
+
+<!-- Börjar HTML-sidan och berättar att språket är svenska. -->
 <html lang="sv">
 
 <head>
+
+    <!-- Gör att svenska bokstäver som å, ä och ö visas rätt. -->
     <meta charset="UTF-8">
+
+    <!-- Gör att hemsidan anpassar sig till skärmens storlek. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- Beskriver för sökmotorer vad sidan handlar om. -->
     <meta name="description" content="Bekräftelse på att ditt kontaktformulär har skickats.">
 
+    <!-- Bestämmer namnet som visas på webbläsarens flik. -->
     <title>Tack för ditt meddelande – Alidin Herzada</title>
 
+    <!-- Kopplar HTML-sidan till CSS-filen som bestämmer utseendet. -->
     <link rel="stylesheet" href="css/style.css">
 
+    <!-- Kopplar JavaScript-filen till sidan och väntar med att köra den tills HTML har lästs in. -->
     <script src="js/script.js" defer></script>
+
+</head>
 </head>
 
 <body>
 
-    <!-- Här börjar sidans översta del. -->
+    <!-- Man får det meddelandet efter man har fyllt i kontaktformuläret. -->
     <header class="header">
 
         <h1 class="header__title">Tack för ditt meddelande!</h1>

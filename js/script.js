@@ -1,18 +1,18 @@
 
-// Hitta platsen där datumet ska visas
+// Hittar platsen i startsida där datumet ska visas
 const dateElement = document.getElementById("current-date");
 
-// Hämta dagens datum
+// Hämtar dagens datum
 const today = new Date();
 
-// Formatera datumet på svenska
+// Bestämmer datumet på svenska
 const formattedDate = today.toLocaleDateString("sv-SE", {
     year: "numeric",
     month: "long",
     day: "numeric"
 });
 
-// Visa datumet på hemsidan
+// Visar datumet på hemsidan
 if (dateElement) {
     dateElement.textContent = formattedDate;
 }

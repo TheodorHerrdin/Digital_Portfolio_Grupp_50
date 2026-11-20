@@ -4,6 +4,7 @@
   box-sizing: border-box;
 }
 
+/*Den vita delen som ligger mellan header och foter*/
 body {
   font-family: Arial, sans-serif;
   margin: 0;
@@ -13,13 +14,6 @@ body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-}
-
-/* Sidans huvudinnehåll */
-.main {
-  flex: 1;
-  margin: 10px 20px;
-  padding: 30px;
 }
 
 /* Header och footer */
@@ -34,33 +28,26 @@ body {
   padding: 40px 20px;
 }
 
-.footer {
-  padding: 10px;
-}
-
-/* Huvudrubriken */
 .header__title {
   font-size: 36px;
   margin-bottom: 15px;
 }
-
-/* Menyn */
+/*menyknappar i header*/
 .header__nav-list {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 20px;
-  list-style: none;
+  display: flex;               /*placerar bredvid varandra*/
+  justify-content: center;     /*placerar i mitten*/
+  flex-wrap: wrap;             /*placerar i nästa rad det är många knappar*/
+  gap: 20px;                   /*20pixlar avstånd mellan knappar*/
+  list-style: none;            /*tar bort prickerna mellan framför knapparna*/
   padding: 0;
   margin: 0;
 }
 
-/* Menyknappar */
 .header__nav-link {
-  display: inline-block;
+  display: inline-block;            /*knapparna ligger bredvid och kan ha sin egen storlek */
   background-color: white;
   color: #010051;
-  text-decoration: none;
+  text-decoration: none;            /*tar bort understreck*/
   padding: 10px 20px;
   border-radius: 8px;
 }
@@ -71,7 +58,14 @@ body {
   transition: 0.3s;
 }
 
-/* Stora rubriker */
+/* Huvudinnehåll på hemsidan */
+.main {
+  flex: 1;                            /*att tar platsen mellan header och footer*/
+  margin: 10px 20px;
+  padding: 30px;
+}
+
+/* Gemensamma rubriker */
 .welcome__title,
 .about__title,
 .skills__title,
@@ -96,7 +90,7 @@ body {
   margin-bottom: 15px;
 }
 
-/* Vanlig text */
+/* Vanliga texter */
 .welcome__text,
 .about__text,
 .skills__item-text,
@@ -111,7 +105,7 @@ body {
   color: #1e3a5f;
 }
 
-/* Välkomstkort */
+/* Startsidan */
 .welcome {
   background-color: white;
   max-width: 800px;
@@ -134,23 +128,28 @@ body {
   object-fit: cover;
 }
 
-.image__caption {
-  font-size: 14px;
+.image__caption {                
+  font-size: 10px;
 }
 
 /* Kontaktformulär */
+.contact {
+  max-width: 700px;
+  margin: 40px auto;
+}
+
 .contact__form {
   display: flex;
   flex-direction: column;
   gap: 10px;
   max-width: 600px;
+  margin: 0 auto;
 }
 
-.contact__label {
+.contact__label {           /*kontakt formulär*/
   font-size: 18px;
 }
 
-/* Formulärfält */
 .contact__input,
 .contact__select,
 .contact__textarea {
@@ -160,16 +159,22 @@ body {
   border-radius: 5px;
 }
 
-.contact__textarea {
+.contact__textarea {              /*rutan storlek*/
   min-height: 100px;
 }
 
-.contact__fieldset {
+.contact__fieldset {              /*kanten runt formulärt fältet*/
   border: 1px solid #999;
   border-radius: 5px;
 }
 
-/* Skicka-knapp */
+/* Kontaktuppgifter */
+.contact-information {
+  max-width: 700px;
+  margin: 40px auto;
+}
+
+/* Knappar */
 .contact__button {
   background-color: #1e3a5f;
   color: white;
@@ -202,7 +207,6 @@ body {
   margin-bottom: 15px;
 }
 
-/* Sammanfattning av uppgifter */
 .thank-you__details {
   background-color: #f4f6f9;
   padding: 20px;
@@ -220,7 +224,6 @@ body {
   margin: 5px 0 10px 0;
 }
 
-/* Tillbaka-knapp */
 .thank-you__link {
   display: inline-block;
   margin-top: 15px;
@@ -231,11 +234,16 @@ body {
   border-radius: 8px;
 }
 
-/* Design för datumet */
+/* Datum */
 .date__text {
   color: #1e3a5f;
   font-size: 18px;
   font-weight: bold;
   margin-top: 20px;
   margin-bottom: 20px;
+}
+
+/* Footer */
+.footer {
+  padding: 10px;
 }
