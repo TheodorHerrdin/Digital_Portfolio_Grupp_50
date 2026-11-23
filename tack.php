@@ -21,15 +21,9 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
 ?>
 
-<!DOCTYPE html>       
+<!DOCTYPE html>  
 <html lang="sv">                            
 
-<head>
-<!-- Gör att webbläsaren använder HTML5. -->
-<!DOCTYPE html>
-
-<!-- Börjar HTML-sidan och berättar att språket är svenska. -->
-<html lang="sv">
 
 <head>
 
@@ -43,7 +37,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     <meta name="description" content="Bekräftelse på att ditt kontaktformulär har skickats.">
 
     <!-- Bestämmer namnet som visas på webbläsarens flik. -->
-    <title>Tack för ditt meddelande – Alidin Herzada</title>
+    <title>Tack för ditt meddelande – Alidin Herrzada</title>
 
     <!-- Kopplar HTML-sidan till CSS-filen som bestämmer utseendet. -->
     <link rel="stylesheet" href="css/style.css">
@@ -51,7 +45,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     <!-- Kopplar JavaScript-filen till sidan och väntar med att köra den tills HTML har lästs in. -->
     <script src="js/script.js" defer></script>
 
-</head>
 </head>
 
 <body>
