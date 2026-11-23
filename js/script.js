@@ -1,6 +1,6 @@
 
 // Hittar platsen i startsida där datumet ska visas
-const dateElement = document.getElementById("current-date");
+const dateElement = document.querySelector('[data-js-target="current-date"]');
 
 // Hämtar dagens datum
 const today = new Date();
