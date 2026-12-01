@@ -175,7 +175,8 @@ body {
 }
 
 /* Knappar */
-.contact__button {
+.contact__button,
+.date__button {
   background-color: #1e3a5f;
   color: white;
   padding: 10px 20px;

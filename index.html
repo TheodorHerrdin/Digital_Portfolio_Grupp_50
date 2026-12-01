@@ -112,9 +112,21 @@
                 utbildning, mina kunskaper och mina projekt inom IT.
             </p>
 
-                <!-- Här visas dagens datum med hjälp av JavaScript. -->
-                <p class="date__text">
-                Dagens datum: <span data-js-target="current-date"></span>
+            <!-- Knapp som visar dagens datum med hjälp av JavaScript. -->
+            <button
+                class="date__button"
+                type="button"
+                data-js-action="show-date">
+
+                Visa dagens datum
+
+            </button>
+
+            <!-- Här visas dagens datum med hjälp av JavaScript efter knapptryck -->
+            <p 
+                class="date__text"
+                data-js-target="current-date"
+                aria-live="polite">
             </p>
 
             <!-- Den här länken tar besökaren till sidan Om mig. -->

@@ -1,18 +1,45 @@
+//Samlar JavaScript-funktionerna på ett ställe
+const actions = {
 
-// Hittar platsen i startsida där datumet ska visas
-const dateElement = document.querySelector('[data-js-target="current-date"]');
+    //Funktion som visar dagens datum
+    'show-date'() {
 
-// Hämtar dagens datum
-const today = new Date();
+        //Hittar platsen där datumet ska visas
+        const dateElement = document.querySelector('[data-js-target="current-date"]');
 
-// Bestämmer datumet på svenska
-const formattedDate = today.toLocaleDateString("sv-SE", {
-    year: "numeric",
-    month: "long",
-    day: "numeric"
+        //Hämtar dagens datum
+        const today = new Date();
+
+        //Bestämmer datumet på svenska
+        const formattedDate = today.toLocaleDateString("sv-SE", {
+            year: "numeric",
+            month: "long",
+            day: "numeric"
+        });
+
+        //Visar datumet på hemsidan
+        if (dateElement) {
+            dateElement.textContent = formattedDate;
+        }
+    }
+};
+
+//Lyssnar efter klick på sidan
+document.addEventListener('click', (event) => {
+
+    //Hittar elementet med en ACTION-krok
+    const button = event.target.closest('[data-js-action]');
+
+    //Avslutar om ingen ACTION-krok finns
+    if (!button) return;
+
+    //Hämtar namnet på åtgärden från HTML
+    const actionName = button.dataset.jsAction;
+
+    //Kontrollerar att funktionen finns i actions-objektet
+    if (typeof actions[actionName] === 'function') {
+
+        //Kör funktionen som motsvarar ACTION-kroken
+        actions[actionName](button);
+    }
 });
-
-// Visar datumet på hemsidan
-if (dateElement) {
-    dateElement.textContent = formattedDate;
-}
