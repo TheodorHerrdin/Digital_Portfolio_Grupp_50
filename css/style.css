@@ -120,6 +120,13 @@ body {
   margin-top: 0;
 }
 
+/* Placerar projektkorten i två lika breda kolumner med mellanrum. */
+.projects__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
 /* Bild */
 .image__picture {
   width: 200px;
