@@ -120,6 +120,23 @@ body {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
+/* Anpassar välkomstkortet och sidans avstånd på små skärmar. */
+@media (max-width: 600px) {
+  .main {
+      margin: 10px;
+      padding: 10px;
+  }
+
+  .welcome {
+      margin: 20px auto;
+      padding: 20px;
+  }
+
+  .welcome__title {
+      font-size: 28px;
+  }
+}
+
 /* Anpassar välkomstrubrikens storlek och avstånd. */
 .welcome__title {
   font-size: 32px;
