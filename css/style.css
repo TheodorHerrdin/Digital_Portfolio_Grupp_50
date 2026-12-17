@@ -147,6 +147,13 @@ body {
     border: 2px solid #1e3a5f;
 }
 
+/* Anpassar projektkorten till mindre skärmar. */
+@media (max-width: 767px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Bestämmer profilbildens storlek och runda form. */
 .image__picture {
   width: 200px;
