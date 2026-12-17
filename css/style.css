@@ -186,7 +186,8 @@ body {
 }
 
 .contact__button:hover,
-.thank-you__link:hover {
+.thank-you__link:hover,
+.date__button:hover {
   background-color: #365b85;
 }
 
