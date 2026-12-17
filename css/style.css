@@ -1,10 +1,10 @@
 
-/* Grundinställningar */
+/* Grundinställningar för elementens storlek. */
 * {
   box-sizing: border-box;
 }
 
-/*Den vita delen som ligger mellan header och foter*/
+/* Bestämmer sidans typsnitt, färger och grundlayout. */
 body {
   font-family: Arial, sans-serif;
   margin: 0;
@@ -16,7 +16,7 @@ body {
   min-height: 100vh;
 }
 
-/* Header och footer */
+/* Ger header och footer samma färger och centrerad text. */
 .header,
 .footer {
   background-color: #1e3a5f;
@@ -24,48 +24,53 @@ body {
   text-align: center;
 }
 
+/* Skapar utrymme inuti headern. */
 .header {
   padding: 40px 20px;
 }
 
+/* Bestämmer storlek och avstånd för huvudrubriken. */
 .header__title {
   font-size: 36px;
   margin-bottom: 15px;
 }
-/*menyknappar i header*/
+
+/* Placerar menyvalen bredvid varandra med Flexbox. */
 .header__nav-list {
-  display: flex;               /*placerar bredvid varandra*/
-  justify-content: center;     /*placerar i mitten*/
-  flex-wrap: wrap;             /*placerar i nästa rad det är många knappar*/
-  gap: 20px;                   /*20pixlar avstånd mellan knappar*/
-  list-style: none;            /*tar bort prickerna mellan framför knapparna*/
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
   padding: 0;
   margin: 0;
 }
 
+/* Bestämmer utseendet på navigeringslänkarna. */
 .header__nav-link {
-  display: inline-block;            /*knapparna ligger bredvid och kan ha sin egen storlek */
+  display: inline-block;
   background-color: white;
   color: #010051;
-  text-decoration: none;            /*tar bort understreck*/
+  text-decoration: none;
   padding: 10px 20px;
   border-radius: 8px;
 }
 
+/* Ändrar navigeringslänkarnas färger när muspekaren förs över dem. */
 .header__nav-link:hover {
   background-color: #1e3a5f;
   color: white;
   transition: 0.3s;
 }
 
-/* Huvudinnehåll på hemsidan */
+/* Skapar utrymme för huvudinnehållet mellan header och footer. */
 .main {
-  flex: 1;                            /*att tar platsen mellan header och footer*/
+  flex: 1;
   margin: 10px 20px;
   padding: 30px;
 }
 
-/* Gemensamma rubriker */
+/* Ger sektionernas huvudrubriker samma färg, storlek och avstånd. */
 .welcome__title,
 .about__title,
 .skills__title,
@@ -80,7 +85,7 @@ body {
   margin-bottom: 20px;
 }
 
-/* Mindre rubriker */
+/* Ger mindre rubriker samma färg, storlek och avstånd. */
 .skills__item-title,
 .projects__item-title,
 .education__item-title,
@@ -90,7 +95,7 @@ body {
   margin-bottom: 15px;
 }
 
-/* Vanliga texter */
+/* Ger vanliga texter samma storlek, radavstånd och färg. */
 .welcome__text,
 .about__text,
 .skills__item-text,
@@ -105,7 +110,7 @@ body {
   color: #1e3a5f;
 }
 
-/* Startsidan */
+/* Bestämmer utseendet på välkomstsektionen. */
 .welcome {
   background-color: white;
   max-width: 800px;
@@ -115,19 +120,34 @@ body {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
+/* Anpassar välkomstrubrikens storlek och avstånd. */
 .welcome__title {
   font-size: 32px;
   margin-top: 0;
 }
 
-/* Placerar projektkorten i två lika breda kolumner med mellanrum. */
+/* Placerar projektkorten i två lika breda kolumner med CSS Grid. */
 .projects__grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
 }
 
-/* Bild */
+/* Ger alla projektkort samma grundutseende. */
+.projects__item {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Framhäver ett utvalt projektkort med annan färg och kantlinje. */
+.projects__item--featured {
+    background-color: #eaf1f8;
+    border: 2px solid #1e3a5f;
+}
+
+/* Bestämmer profilbildens storlek och runda form. */
 .image__picture {
   width: 200px;
   height: 200px;
@@ -135,16 +155,18 @@ body {
   object-fit: cover;
 }
 
+/* Bestämmer textstorleken under bilden. */
 .image__caption {                
   font-size: 14px;
 }
 
-/* Kontaktformulär */
+/* Begränsar kontaktsektionens bredd och centrerar den. */
 .contact {
   max-width: 700px;
   margin: 40px auto;
 }
 
+/* Placerar formulärfälten under varandra med Flexbox. */
 .contact__form {
   display: flex;
   flex-direction: column;
@@ -153,10 +175,12 @@ body {
   margin: 0 auto;
 }
 
-.contact__label {           /*kontakt formulär*/
+/* Bestämmer textstorleken på formulärets etiketter. */
+.contact__label {
   font-size: 18px;
 }
 
+/* Ger formulärfälten samma avstånd och utseende. */
 .contact__input,
 .contact__select,
 .contact__textarea {
@@ -166,22 +190,24 @@ body {
   border-radius: 5px;
 }
 
-.contact__textarea {              /*rutan storlek*/
+/* Bestämmer minsta höjden på meddelanderutan. */
+.contact__textarea {
   min-height: 100px;
 }
 
-.contact__fieldset {              /*kanten runt formulärt fältet*/
+/* Ger formulärets fältgrupp en kantlinje och rundade hörn. */
+.contact__fieldset {
   border: 1px solid #999;
   border-radius: 5px;
 }
 
-/* Kontaktuppgifter */
+/* Begränsar kontaktuppgifternas bredd och centrerar sektionen. */
 .contact-information {
   max-width: 700px;
   margin: 40px auto;
 }
 
-/* Knappar */
+/* Ger kontaktknappen och datumknappen samma utseende. */
 .contact__button,
 .date__button {
   background-color: #1e3a5f;
@@ -192,13 +218,14 @@ body {
   cursor: pointer;
 }
 
+/* Ändrar färg på knappar och tacklänken vid hovring. */
 .contact__button:hover,
 .thank-you__link:hover,
 .date__button:hover {
   background-color: #365b85;
 }
 
-/* Tack-sidan */
+/* Bestämmer utseendet på tacksektionen. */
 .thank-you {
   background-color: white;
   max-width: 700px;
@@ -208,14 +235,17 @@ body {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
+/* Tar bort det övre avståndet på tackrubriken. */
 .thank-you__heading {
   margin-top: 0;
 }
 
+/* Skapar avstånd under texten på tacksidan. */
 .thank-you__text {
   margin-bottom: 15px;
 }
 
+/* Ger sammanfattningen på tacksidan en egen bakgrund och avstånd. */
 .thank-you__details {
   background-color: #f4f6f9;
   padding: 20px;
@@ -223,16 +253,19 @@ body {
   margin: 20px 0;
 }
 
+/* Framhäver rubrikerna för uppgifterna i sammanfattningen. */
 .thank-you__details dt {
   font-weight: bold;
   color: #1e3a5f;
   margin-top: 10px;
 }
 
+/* Skapar avstånd runt uppgifterna i sammanfattningen. */
 .thank-you__details dd {
   margin: 5px 0 10px 0;
 }
 
+/* Bestämmer utseendet på länken tillbaka till startsidan. */
 .thank-you__link {
   display: inline-block;
   margin-top: 15px;
@@ -243,7 +276,7 @@ body {
   border-radius: 8px;
 }
 
-/* Datum */
+/* Bestämmer utseendet på datumtexten. */
 .date__text {
   color: #1e3a5f;
   font-size: 18px;
@@ -252,7 +285,7 @@ body {
   margin-bottom: 20px;
 }
 
-/* Footer */
+/* Skapar utrymme inuti footern. */
 .footer {
   padding: 10px;
 }
