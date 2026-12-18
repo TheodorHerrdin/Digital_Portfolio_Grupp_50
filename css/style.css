@@ -120,6 +120,12 @@ body {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
+/* Anpassar välkomstrubrikens storlek och avstånd. */
+.welcome__title {
+  font-size: 32px;
+  margin-top: 0;
+}
+
 /* Anpassar välkomstkortet och sidans avstånd på små skärmar. */
 @media (max-width: 600px) {
   .main {
@@ -135,12 +141,6 @@ body {
   .welcome__title {
       font-size: 28px;
   }
-}
-
-/* Anpassar välkomstrubrikens storlek och avstånd. */
-.welcome__title {
-  font-size: 32px;
-  margin-top: 0;
 }
 
 /* Placerar projektkorten i två lika breda kolumner med CSS Grid. */
